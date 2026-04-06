@@ -1,0 +1,23 @@
+Get http://localhost:5018/ 
+###
+Get http://localhost:5018/blogs
+###
+Get http://localhost:5018/blogs/Game Blog
+###
+Post http://localhost:5018/blogs
+Content-Type: application/json
+
+{
+    "title": "Game Blog",
+    "about": "A blog about games"
+}
+###
+POST http://localhost:5018/blogs
+Content-Type: application/json
+
+{
+    "title": "Game Blog",
+    "about": "A blog about games is being updated"
+}
+###
+DELETE http://localhost:5018/blogs/Tech Blog
